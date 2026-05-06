@@ -1,8 +1,9 @@
 # Stock Investment ML System
 
 **Autores:**  
+
 - Luis Guillermo Rivera Stephens  
-- Rafael Emilio Velazco Rosas  
+- Rafael Emilio Velazco Rosas
 
 ## Descripción del Proyecto
 
@@ -15,12 +16,14 @@ El sistema analiza variables fundamentales de empresas, como activos, efectivo, 
 Se desarrollan dos modelos principales:
 
 ### 1. Clasificación Binaria
+
 Determina si una inversión es viable o no viable, con base en el retorno futuro de la acción.
 
 - Output: `0` = No viable
 - Output: `1` = Viable
 
 ### 2. Regresión
+
 Predice el retorno esperado de una acción en porcentaje.
 
 - Output: valor continuo en porcentaje
@@ -46,20 +49,24 @@ Incluye variables como:
 El flujo del sistema está compuesto por las siguientes etapas:
 
 ### 1. Data Processing
+
 - Limpieza de datos
 - Manejo de valores nulos
 - Normalización
 
 ### 2. Feature Engineering
+
 - Cálculo de retornos históricos
 - Volatilidad
 - Variables derivadas financieras
 
 ### 3. Target Generation
+
 - Clasificación: basada en retorno futuro con un umbral definido
 - Regresión: retorno porcentual futuro
 
 ### 4. Model Training
+
 - Modelo: MLP (Multi-Layer Perceptron)
 - Tipo de datos: tabulares
 - Entrenamiento supervisado
@@ -93,3 +100,5 @@ El sistema final recibirá variables fundamentales de una empresa y devolverá:
   "pb_ratio": 2,
   "price": 120
 }
+```
+
