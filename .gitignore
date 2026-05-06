@@ -1,4 +1,7 @@
 /venv/
 .env
 models/*.pt
+
+.ipynb_checkpoints/
+mlflow.db
 mlruns/
